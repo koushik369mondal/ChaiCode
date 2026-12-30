@@ -6,10 +6,14 @@ Chai Page
 
 {% block content %}
 <h1>All type of chai available for you</h1>
-{% for chai in chais %}
-    <div class="chai-item">
-        <img src={{chai.image.url}} alt="">
-    </div>
-{% endfor %}
+
+<div class="grid grid-cols-3 gap-4">
+    {% for chai in chais %}
+        <div class="chai-item">
+            <img src={{chai.image.url}} alt="">
+        </div>
+    {% endfor %}
+</div>
+
 {% endblock content %}
 
